@@ -1,0 +1,10 @@
+{
+  "seed": 45026,
+  "mc_final_empirical_mcse": 0.0030924142295594174,
+  "weighted_minus_pooled": 0.0,
+  "unweighted_minus_pooled": -0.5732978622198547,
+  "float32_minus_float64": -5.762740363479679e-05,
+  "dp_epsilon_0_5_rmse": 0.005583314347689137,
+  "n_synthetic_records_distributed": 1200,
+  "status": "synthetic educational lab only"
+}

@@ -1,0 +1,4 @@
+calculation,estimated_mean,absolute_deviation_from_float64
+Float64 batch,1000.0017055766224,0.0
+Float64 chunked,1000.0017055766224,0.0
+Float32 batch,1000.0016479492188,5.762740363479679e-05
