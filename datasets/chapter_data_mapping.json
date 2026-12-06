@@ -1,0 +1,231 @@
+[
+  {
+    "chapter": 2,
+    "notebook": "notebooks/chapter_02/chapter_02__asymmetric_classification_and_capacity.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [
+      "adult.zip"
+    ],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 8,
+    "notebook": "notebooks/chapter_08/chapter_08__bootstrap_uncertainty_stability.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [
+      "import statsmodels.api as sm; cars_df = sm.datasets.get_rdataset(\"cars\", \"datasets\").data"
+    ],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 11,
+    "notebook": "notebooks/chapter_11/chapter_11__generalisation_under_distribution_shift.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 12,
+    "notebook": "notebooks/chapter_12/chapter_12__probability_calibration.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [
+      "install.packages(\"palmerpenguins\")"
+    ],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 14,
+    "notebook": "notebooks/chapter_14/chapter_14__reliability_versus_validity.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [
+      "student+performance.zip"
+    ],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 15,
+    "notebook": "notebooks/chapter_15/chapter_15__stratified_versus_simple_random_sampling.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 16,
+    "notebook": "notebooks/chapter_16/chapter_16__confounding_and_attrition_stress_test.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 17,
+    "notebook": "notebooks/chapter_17/chapter_17__selection_bias_mechanism.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [
+      "bank+marketing.zip"
+    ],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 19,
+    "notebook": "notebooks/chapter_19/chapter_19__leakage_contained_preprocessing.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [
+      "wine+quality.zip"
+    ],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 20,
+    "notebook": "notebooks/chapter_20/chapter_20__count_model_dispersion.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [
+      "bike+sharing+dataset.zip"
+    ],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 22,
+    "notebook": "notebooks/chapter_22/chapter_22__confidence_interval_coverage.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [
+      "install.packages(\"palmerpenguins\")"
+    ],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 23,
+    "notebook": "notebooks/chapter_23/chapter_23__type_i_error_and_statistical_power.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [
+      "breast+cancer+wisconsin+diagnostic.zip"
+    ],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 25,
+    "notebook": "notebooks/chapter_25/chapter_25__meta_analysis_and_heterogeneity.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 26,
+    "notebook": "notebooks/chapter_26/chapter_26__robustness_to_contamination.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [
+      "wine+quality.zip"
+    ],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 28,
+    "notebook": "notebooks/chapter_28/chapter_28__observed_data_causal_adjustment.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [
+      "bank+marketing.zip"
+    ],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 30,
+    "notebook": "notebooks/chapter_30/chapter_30__longitudinal_dependence.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [
+      "individual+household+electric+power+consumption.zip"
+    ],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 31,
+    "notebook": "notebooks/chapter_31/chapter_31__rolling_origin_forecasting.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [
+      "bike+sharing+dataset.zip"
+    ],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 33,
+    "notebook": "notebooks/chapter_33/chapter_33__certified_finite_scenario_allocation.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [
+      "bike+sharing+dataset.zip"
+    ],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 36,
+    "notebook": "notebooks/chapter_36/chapter_36__retrieval_ranking_with_distractors.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 39,
+    "notebook": "notebooks/chapter_39/chapter_39__absolute_versus_relative_risk.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [
+      "https://ourworldindata.org/grapher/population-with-un-projections.metadata.json?v=1&csvType=full&useColumnShortNames=true"
+    ],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 40,
+    "notebook": "notebooks/chapter_40/chapter_40__institutional_indicator_traceability.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [
+      "GI_AII.csv"
+    ],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 41,
+    "notebook": "notebooks/chapter_41/chapter_41__sensor_drift_and_measurement_missingness.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [
+      "air+quality.zip"
+    ],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 42,
+    "notebook": "notebooks/chapter_42/chapter_42__capacity_decision_value.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [
+      "bike+sharing+dataset.zip"
+    ],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 43,
+    "notebook": "notebooks/chapter_43/chapter_43__joined_indicators_and_provenance.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [
+      "GI_AII.csv"
+    ],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 45,
+    "notebook": "notebooks/chapter_45/chapter_45__shift_uncertainty_and_abstention.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 46,
+    "notebook": "notebooks/chapter_46/chapter_46__tail_modelling_stress_check.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [],
+    "observational_data_used_in_existing_notebook": false
+  },
+  {
+    "chapter": 47,
+    "notebook": "notebooks/chapter_47/chapter_47__decision_thresholds_and_monitoring.ipynb",
+    "experiment_data": "synthetic generated within notebook",
+    "suggested_external_datasets": [
+      "bike+sharing+dataset.zip"
+    ],
+    "observational_data_used_in_existing_notebook": false
+  }
+]

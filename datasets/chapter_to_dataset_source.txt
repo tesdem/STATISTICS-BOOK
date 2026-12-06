@@ -1,0 +1,37 @@
+Chapter 1. install.packages("palmerpenguins")
+Chapter 2. adult.zip
+Chapter 3. iris.zip
+Chapter 4. breast+cancer+wisconsin+diagnostic.zip
+Chapter 5. https://ourworldindata.org/grapher/population-with-un-projections.metadata.json?v=1&csvType=full&useColumnShortNames=true
+Chapter 7. HistData_1.1.1.zip
+Chapter 8. import statsmodels.api as sm; cars_df = sm.datasets.get_rdataset("cars", "datasets").data
+Chapter 9. online+retail.zip
+Chapter 10. 
+Chapter 12. install.packages("palmerpenguins")
+Chapter 13. air+quality.zip
+Chapter 14. student+performance.zip
+Chapter 17. bank+marketing.zip
+Chapter 18 - 19. wine+quality.zip
+Chapter 20. bike+sharing+dataset.zip
+Chapter 21. mushroom.zip
+Chapter 22. install.packages("palmerpenguins")
+Chapter 23. breast+cancer+wisconsin+diagnostic.zip
+Chapter 24. heart+disease.zip
+Chapter 26. wine+quality.zip
+Chapter 27. install.packages("palmerpenguins")
+Chapter 28. bank+marketing.zip
+Chapter 29. houses.zip
+Chapter 30. individual+household+electric+power+consumption.zip
+Chapter 31. bike+sharing+dataset.zip
+Chapter 32. breast+cancer+wisconsin+diagnostic.zip
+Chapter 33. bike+sharing+dataset.zip
+Chapter 34. wine+quality.zip
+Chapter 38. adult.zip
+Chapter 39. https://ourworldindata.org/grapher/population-with-un-projections.metadata.json?v=1&csvType=full&useColumnShortNames=true
+Chapter 40. GI_AII.csv
+Chapter 41. air+quality.zip
+Chapter 42. bike+sharing+dataset.zip
+Chapter 43. GI_AII.csv
+Chapter 47. bike+sharing+dataset.zip
+Chapter 48. install.packages("palmerpenguins")
+

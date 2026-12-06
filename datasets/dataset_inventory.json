@@ -1,0 +1,406 @@
+[
+  {
+    "dataset_id": "histdata_1_1_1",
+    "archive": "datasets/raw_archives/histdata_1_1_1.zip",
+    "archive_sha256": "1f11088a45c08acce91f45cfab11e525fefe99d780e3eea54d5d31b58822fbf1",
+    "extracted_files": [
+      {
+        "path": "datasets/extracted/histdata_1_1_1/HistData/CONTRIBUTING.html",
+        "bytes": 631324
+      },
+      {
+        "path": "datasets/extracted/histdata_1_1_1/HistData/CONTRIBUTING.md",
+        "bytes": 5773
+      },
+      {
+        "path": "datasets/extracted/histdata_1_1_1/HistData/DESCRIPTION",
+        "bytes": 3728
+      },
+      {
+        "path": "datasets/extracted/histdata_1_1_1/HistData/doc/HistData-Challenge.html",
+        "bytes": 8649532
+      },
+      {
+        "path": "datasets/extracted/histdata_1_1_1/HistData/doc/HistData-Challenge.R",
+        "bytes": 6826
+      },
+      {
+        "path": "datasets/extracted/histdata_1_1_1/HistData/doc/HistData-Challenge.Rmd",
+        "bytes": 44098
+      },
+      {
+        "path": "datasets/extracted/histdata_1_1_1/HistData/doc/index.html",
+        "bytes": 2003
+      },
+      {
+        "path": "datasets/extracted/histdata_1_1_1/HistData/doc/Snow_deaths-duplicates.html",
+        "bytes": 85393
+      },
+      {
+        "path": "datasets/extracted/histdata_1_1_1/HistData/doc/Snow_deaths-duplicates.R",
+        "bytes": 11824
+      },
+      {
+        "path": "datasets/extracted/histdata_1_1_1/HistData/doc/Snow_deaths-duplicates.Rmd",
+        "bytes": 16140
+      },
+      {
+        "path": "datasets/extracted/histdata_1_1_1/HistData/help/AnIndex",
+        "bytes": 1651
+      },
+      {
+        "path": "datasets/extracted/histdata_1_1_1/HistData/help/figures/logo.png",
+        "bytes": 19054
+      },
+      {
+        "path": "datasets/extracted/histdata_1_1_1/HistData/html/00Index.html",
+        "bytes": 12125
+      },
+      {
+        "path": "datasets/extracted/histdata_1_1_1/HistData/html/R.css",
+        "bytes": 2274
+      },
+      {
+        "path": "datasets/extracted/histdata_1_1_1/HistData/images/google-toledo-rome3.jpg",
+        "bytes": 35349
+      },
+      {
+        "path": "datasets/extracted/histdata_1_1_1/HistData/INDEX",
+        "bytes": 3995
+      },
+      {
+        "path": "datasets/extracted/histdata_1_1_1/HistData/MD5",
+        "bytes": 1937
+      },
+      {
+        "path": "datasets/extracted/histdata_1_1_1/HistData/NAMESPACE",
+        "bytes": 310
+      },
+      {
+        "path": "datasets/extracted/histdata_1_1_1/HistData/NEWS.md",
+        "bytes": 9061
+      },
+      {
+        "path": "datasets/extracted/histdata_1_1_1/HistData/R/HistData",
+        "bytes": 1058
+      },
+      {
+        "path": "datasets/extracted/histdata_1_1_1/HistData/WORDLIST",
+        "bytes": 1790
+      }
+    ],
+    "archive_files": 47,
+    "provenance": "User provided; verify source access, license and version before redistribution or scientific reuse"
+  },
+  {
+    "dataset_id": "adult",
+    "archive": "datasets/raw_archives/adult.zip",
+    "archive_sha256": "7537312dd56c2b98035880805ce99e68183a30ee468aa5329d6df0fbb3cc21bb",
+    "extracted_files": [
+      {
+        "path": "datasets/extracted/adult/Index",
+        "bytes": 140
+      },
+      {
+        "path": "datasets/extracted/adult/adult.data",
+        "bytes": 3974305
+      },
+      {
+        "path": "datasets/extracted/adult/adult.names",
+        "bytes": 5229
+      },
+      {
+        "path": "datasets/extracted/adult/adult.test",
+        "bytes": 2003153
+      },
+      {
+        "path": "datasets/extracted/adult/old.adult.names",
+        "bytes": 4267
+      }
+    ],
+    "archive_files": 5,
+    "provenance": "User provided; verify source access, license and version before redistribution or scientific reuse"
+  },
+  {
+    "dataset_id": "air_quality",
+    "archive": "datasets/raw_archives/air_quality.zip",
+    "archive_sha256": "d4a64013fb385288a8a48d9d193ca7079b2e1bbddf6f8d458feb8c08ab2b8a2a",
+    "extracted_files": [
+      {
+        "path": "datasets/extracted/air_quality/AirQualityUCI.csv",
+        "bytes": 785065
+      },
+      {
+        "path": "datasets/extracted/air_quality/AirQualityUCI.xlsx",
+        "bytes": 1298197
+      }
+    ],
+    "archive_files": 2,
+    "provenance": "User provided; verify source access, license and version before redistribution or scientific reuse"
+  },
+  {
+    "dataset_id": "bank_marketing",
+    "archive": "datasets/raw_archives/bank_marketing.zip",
+    "archive_sha256": "e0bf5f5de5b846e2f18e9d90606637267d46dfa260e0f17bb12e605db5efbeb4",
+    "extracted_files": [
+      {
+        "path": "datasets/extracted/bank_marketing/bank.zip",
+        "bytes": 579043
+      },
+      {
+        "path": "datasets/extracted/bank_marketing/bank-additional.zip",
+        "bytes": 444572
+      }
+    ],
+    "archive_files": 2,
+    "provenance": "User provided; verify source access, license and version before redistribution or scientific reuse"
+  },
+  {
+    "dataset_id": "bike_sharing_dataset",
+    "archive": "datasets/raw_archives/bike_sharing_dataset.zip",
+    "archive_sha256": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401",
+    "extracted_files": [
+      {
+        "path": "datasets/extracted/bike_sharing_dataset/Readme.txt",
+        "bytes": 5607
+      },
+      {
+        "path": "datasets/extracted/bike_sharing_dataset/day.csv",
+        "bytes": 57569
+      },
+      {
+        "path": "datasets/extracted/bike_sharing_dataset/hour.csv",
+        "bytes": 1156736
+      }
+    ],
+    "archive_files": 3,
+    "provenance": "User provided; verify source access, license and version before redistribution or scientific reuse"
+  },
+  {
+    "dataset_id": "breast_cancer_wisconsin_diagnostic",
+    "archive": "datasets/raw_archives/breast_cancer_wisconsin_diagnostic.zip",
+    "archive_sha256": "bc154869ef13f753f9e2b5a17e248cfe1ba4b6721db7c4da9f4880e40b05d3af",
+    "extracted_files": [
+      {
+        "path": "datasets/extracted/breast_cancer_wisconsin_diagnostic/wdbc.data",
+        "bytes": 124103
+      },
+      {
+        "path": "datasets/extracted/breast_cancer_wisconsin_diagnostic/wdbc.names",
+        "bytes": 4708
+      }
+    ],
+    "archive_files": 2,
+    "provenance": "User provided; verify source access, license and version before redistribution or scientific reuse"
+  },
+  {
+    "dataset_id": "heart_disease",
+    "archive": "datasets/raw_archives/heart_disease.zip",
+    "archive_sha256": "b17cd273da9ce1caa4710fce80227ea454d4dbf9fcbc8e6a9121672751563adc",
+    "extracted_files": [
+      {
+        "path": "datasets/extracted/heart_disease/Index",
+        "bytes": 644
+      },
+      {
+        "path": "datasets/extracted/heart_disease/WARNING",
+        "bytes": 407
+      },
+      {
+        "path": "datasets/extracted/heart_disease/ask-detrano",
+        "bytes": 587
+      },
+      {
+        "path": "datasets/extracted/heart_disease/bak",
+        "bytes": 6737
+      },
+      {
+        "path": "datasets/extracted/heart_disease/cleve.mod",
+        "bytes": 23941
+      },
+      {
+        "path": "datasets/extracted/heart_disease/cleveland.data",
+        "bytes": 60669
+      },
+      {
+        "path": "datasets/extracted/heart_disease/costs/Index",
+        "bytes": 250
+      },
+      {
+        "path": "datasets/extracted/heart_disease/costs/heart-disease.README",
+        "bytes": 2558
+      },
+      {
+        "path": "datasets/extracted/heart_disease/costs/heart-disease.cost",
+        "bytes": 185
+      },
+      {
+        "path": "datasets/extracted/heart_disease/costs/heart-disease.delay",
+        "bytes": 234
+      },
+      {
+        "path": "datasets/extracted/heart_disease/costs/heart-disease.expense",
+        "bytes": 279
+      },
+      {
+        "path": "datasets/extracted/heart_disease/costs/heart-disease.group",
+        "bytes": 94
+      },
+      {
+        "path": "datasets/extracted/heart_disease/heart-disease.names",
+        "bytes": 10060
+      },
+      {
+        "path": "datasets/extracted/heart_disease/hungarian.data",
+        "bytes": 62192
+      },
+      {
+        "path": "datasets/extracted/heart_disease/long-beach-va.data",
+        "bytes": 39892
+      },
+      {
+        "path": "datasets/extracted/heart_disease/new.data",
+        "bytes": 389771
+      },
+      {
+        "path": "datasets/extracted/heart_disease/processed.cleveland.data",
+        "bytes": 18461
+      },
+      {
+        "path": "datasets/extracted/heart_disease/processed.hungarian.data",
+        "bytes": 10263
+      },
+      {
+        "path": "datasets/extracted/heart_disease/processed.switzerland.data",
+        "bytes": 4109
+      },
+      {
+        "path": "datasets/extracted/heart_disease/processed.va.data",
+        "bytes": 6737
+      },
+      {
+        "path": "datasets/extracted/heart_disease/reprocessed.hungarian.data",
+        "bytes": 11058
+      },
+      {
+        "path": "datasets/extracted/heart_disease/switzerland.data",
+        "bytes": 24674
+      }
+    ],
+    "archive_files": 23,
+    "provenance": "User provided; verify source access, license and version before redistribution or scientific reuse"
+  },
+  {
+    "dataset_id": "houses",
+    "archive": "datasets/raw_archives/houses.zip",
+    "archive_sha256": "8b18f0a01cf9c99a65174d18fa582aa31971dfe55a26ad794f3299937c3708d7",
+    "extracted_files": [
+      {
+        "path": "datasets/extracted/houses/cadata.txt",
+        "bytes": 4686855
+      }
+    ],
+    "archive_files": 1,
+    "provenance": "User provided; verify source access, license and version before redistribution or scientific reuse"
+  },
+  {
+    "dataset_id": "individual_household_electric_power_consumption",
+    "archive": "datasets/raw_archives/individual_household_electric_power_consumption.zip",
+    "archive_sha256": "9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff",
+    "extracted_files": [],
+    "archive_files": 1,
+    "provenance": "User provided; verify source access, license and version before redistribution or scientific reuse"
+  },
+  {
+    "dataset_id": "iris",
+    "archive": "datasets/raw_archives/iris.zip",
+    "archive_sha256": "d11fe30213d36434a0879aab7cb00ce3c812eb7ba2495874438abff7b7b762e9",
+    "extracted_files": [
+      {
+        "path": "datasets/extracted/iris/Index",
+        "bytes": 105
+      },
+      {
+        "path": "datasets/extracted/iris/bezdekIris.data",
+        "bytes": 4551
+      },
+      {
+        "path": "datasets/extracted/iris/iris.data",
+        "bytes": 4551
+      },
+      {
+        "path": "datasets/extracted/iris/iris.names",
+        "bytes": 2998
+      }
+    ],
+    "archive_files": 4,
+    "provenance": "User provided; verify source access, license and version before redistribution or scientific reuse"
+  },
+  {
+    "dataset_id": "mushroom",
+    "archive": "datasets/raw_archives/mushroom.zip",
+    "archive_sha256": "face32f32647e0d939f6233f36dd30dd5d619ae9f3f9b8e10bea4ac7e1f60b1a",
+    "extracted_files": [
+      {
+        "path": "datasets/extracted/mushroom/Index",
+        "bytes": 193
+      },
+      {
+        "path": "datasets/extracted/mushroom/README",
+        "bytes": 853
+      },
+      {
+        "path": "datasets/extracted/mushroom/agaricus-lepiota.data",
+        "bytes": 373704
+      },
+      {
+        "path": "datasets/extracted/mushroom/agaricus-lepiota.names",
+        "bytes": 6816
+      }
+    ],
+    "archive_files": 5,
+    "provenance": "User provided; verify source access, license and version before redistribution or scientific reuse"
+  },
+  {
+    "dataset_id": "online_retail",
+    "archive": "datasets/raw_archives/online_retail.zip",
+    "archive_sha256": "f5385cbb54bbebf7196389109c6b0621faab0c304e3702548165e71c84aede8b",
+    "extracted_files": [],
+    "archive_files": 1,
+    "provenance": "User provided; verify source access, license and version before redistribution or scientific reuse"
+  },
+  {
+    "dataset_id": "student_performance",
+    "archive": "datasets/raw_archives/student_performance.zip",
+    "archive_sha256": "82ae9d66437b9808df42e8c89d2bb179c46e9cfbcf06f38abc1d20b3b747e177",
+    "extracted_files": [
+      {
+        "path": "datasets/extracted/student_performance/student.zip",
+        "bytes": 20478
+      }
+    ],
+    "archive_files": 2,
+    "provenance": "User provided; verify source access, license and version before redistribution or scientific reuse"
+  },
+  {
+    "dataset_id": "wine_quality",
+    "archive": "datasets/raw_archives/wine_quality.zip",
+    "archive_sha256": "3ed56667f4b828242bd732d7d1dd7f2861e54432239d7fa63877014cbb0304d4",
+    "extracted_files": [
+      {
+        "path": "datasets/extracted/wine_quality/winequality-red.csv",
+        "bytes": 84199
+      },
+      {
+        "path": "datasets/extracted/wine_quality/winequality-white.csv",
+        "bytes": 264426
+      },
+      {
+        "path": "datasets/extracted/wine_quality/winequality.names",
+        "bytes": 3305
+      }
+    ],
+    "archive_files": 3,
+    "provenance": "User provided; verify source access, license and version before redistribution or scientific reuse"
+  }
+]
