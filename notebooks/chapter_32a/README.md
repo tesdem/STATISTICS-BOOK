@@ -1,6 +1,6 @@
 # Chapter 32A: The Stability of Evidence-Based Decisions — From Evidence to Robust, Accountable Action
 
-File: `chapter_32a_resource.ipynb`.
+Files: `chapter_32a_reversal.ipynb`, `chapter_32a_coupled.ipynb`, and `chapter_32a_resource.ipynb`.
 
 **WHAT:** Decision-reversal radius.
 
