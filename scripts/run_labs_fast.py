@@ -7,8 +7,8 @@ from scripts.lab_engine import run_lab
 manifest=json.loads((ROOT/'docs/notebook_manifest.json').read_text())
 rows=[]
 for entry in manifest:
-    if entry['chapter']=='42A':
-        rows.append((entry['path'],'NOT_TESTED_BY_FAST_RUN','Observed RAND notebook requires full kernel execution'))
+    if entry['origin'] != 'new V9 educational reconstruction':
+        rows.append((entry['path'],'NOT_TESTED_BY_FAST_RUN','Standalone notebook requires full kernel execution'))
         continue
     try:
         res=run_lab(entry['chapter'],entry['chapter'],variant=entry['variant'])
@@ -17,5 +17,5 @@ for entry in manifest:
         rows.append((entry['path'],'FAIL',repr(exc)))
 with open(ROOT/'docs/fast_execution_report.csv','w',newline='') as f:
     w=csv.writer(f);w.writerow(['notebook','status','detail']);w.writerows(rows)
-print('Successful engine calculations:',sum(x[1]=='PASS' for x in rows),'of',len(rows)-1)
+print('Successful engine calculations:',sum(x[1]=='PASS' for x in rows),'of',sum(x[1] != 'NOT_TESTED_BY_FAST_RUN' for x in rows))
 if any(x[1]=='FAIL' for x in rows):sys.exit(1)

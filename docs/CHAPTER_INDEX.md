@@ -1,4 +1,6 @@
-# MASTER_V9 full notebook index
+# MASTER V11 full notebook index
+
+57 notebooks across 54 chapter units.
 
 | Chapter | Book chapter title | Notebook | Evidence |
 |---|---|---|---|
@@ -40,6 +42,7 @@
 | 32A | The Stability of Evidence-Based Decisions — From Evidence to Robust, Accountable Action | `notebooks/chapter_32a/chapter_32a_coupled.ipynb` | Synthetic |
 | 32A | The Stability of Evidence-Based Decisions — From Evidence to Robust, Accountable Action | `notebooks/chapter_32a/chapter_32a_resource.ipynb` | Synthetic |
 | 33 | Optimization, Simulation and Decision Intelligence | `notebooks/chapter_33/chapter_33_main.ipynb` | Synthetic |
+| 33 | Aircraft Winglet Optimisation — applied case study | `notebooks/chapter_33/Chapter_33_Aircraft_Winglet_Optimisation.ipynb` | Synthetic |
 | 34 | Statistics, Data Science and Machine Learning: Learning from Data | `notebooks/chapter_34/chapter_34_main.ipynb` | Synthetic |
 | 35 | The Evolution and Types of Artificial Intelligence: From Rules to Autonomous Systems | `notebooks/chapter_35/chapter_35_main.ipynb` | Synthetic |
 | 36 | Generative AI, Statistical Foundations and Retrieval-Augmented Intelligence | `notebooks/chapter_36/chapter_36_main.ipynb` | Synthetic |
@@ -49,10 +52,12 @@
 | 40 | Statistics, Public Policy and Institutional Intelligence | `notebooks/chapter_40/chapter_40_main.ipynb` | Synthetic |
 | 41 | Statistics Across Scientific and Social Domains: One Logic, Different Questions | `notebooks/chapter_41/chapter_41_main.ipynb` | Synthetic |
 | 42 | From Statistical Evidence to Operational Decisions: Applications, Risk and Value | `notebooks/chapter_42/chapter_42_main.ipynb` | Synthetic |
+| 42A | Actuarial Science — The Science of Financial Risk, Uncertainty and Decision-Making | `notebooks/chapter_42a/chapter_42a_rand_health_insurance.ipynb` | Observed visits + hypothetical financial scenarios |
 | 43 | Shared Institutional Intelligence: Connecting Evidence, Systems and Human Judgement | `notebooks/chapter_43/chapter_43_main.ipynb` | Synthetic |
 | 44 | The Future of Statistical Science: New Data, New Methods and Enduring Principles | `notebooks/chapter_44/chapter_44_main.ipynb` | Synthetic |
 | 45 | Statistics, Artificial Intelligence and the Boundaries of Machine Knowledge | `notebooks/chapter_45/chapter_45_main.ipynb` | Synthetic |
+| 45A | Artificial Intelligence and the Transformation of Statistical Systems | `notebooks/chapter_45A/Chapter_45A_Laboratory.ipynb` | Observed benchmark + simulated errors |
+| 45B | Next-Generation Computing and the Transformation of Statistical Science | `notebooks/chapter_45b/Chapter_45B_Next_Generation_Computing.ipynb` | Synthetic + theoretical |
 | 46 | Uncertainty, Complexity and the Limits of Quantification | `notebooks/chapter_46/chapter_46_main.ipynb` | Synthetic |
 | 47 | From Evidence to Judgement: Responsible Decisions in an Uncertain World | `notebooks/chapter_47/chapter_47_main.ipynb` | Synthetic |
 | 48 | The Science of Evidence and the Practice of Wisdom: A Concluding Synthesis | `notebooks/chapter_48/chapter_48_main.ipynb` | Synthetic |
-| 42A | Actuarial Science — The Science of Financial Risk, Uncertainty and Decision-Making | `notebooks/chapter_42a/chapter_42a_rand_health_insurance.ipynb` | Observed visits + hypothetical financial scenarios |

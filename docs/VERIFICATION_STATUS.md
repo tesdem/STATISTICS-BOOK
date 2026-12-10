@@ -1,3 +1,13 @@
+# MASTER V11 verification — 10 December 2026
+
+- 57 notebook files across 54 chapter units; manifest aligned with the complete inventory.
+- Fresh Jupyter kernel execution on the uploaded source snapshot: **57/57 passed**. See `execution_report_2026-12-10.csv`.
+- Notebook source files are unchanged in this documentation update. The updated runner has not itself been used for a second full execution.
+- Successful execution does not certify empirical validity, printed numerical agreement or independent scholarly approval.
+- The historical engine-level report covers the reconstructed V9 laboratories only.
+
+## Historical verification record
+
 # Verification status — 23 November 2026
 
 - Notebook manifest and notebook JSON schema: 54/54 checked.

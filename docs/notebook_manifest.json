@@ -228,6 +228,12 @@
     "origin": "new V9 educational reconstruction"
   },
   {
+    "chapter": "33",
+    "variant": "winglet",
+    "path": "notebooks/chapter_33/Chapter_33_Aircraft_Winglet_Optimisation.ipynb",
+    "origin": "Synthetic engineering teaching experiment"
+  },
+  {
     "chapter": "34",
     "variant": "main",
     "path": "notebooks/chapter_34/chapter_34_main.ipynb",
@@ -282,6 +288,12 @@
     "origin": "new V9 educational reconstruction"
   },
   {
+    "chapter": "42A",
+    "variant": "observed",
+    "path": "notebooks/chapter_42a/chapter_42a_rand_health_insurance.ipynb",
+    "origin": "previously generated RAND notebook"
+  },
+  {
     "chapter": "43",
     "variant": "main",
     "path": "notebooks/chapter_43/chapter_43_main.ipynb",
@@ -300,6 +312,18 @@
     "origin": "new V9 educational reconstruction"
   },
   {
+    "chapter": "45A",
+    "variant": "main",
+    "path": "notebooks/chapter_45A/Chapter_45A_Laboratory.ipynb",
+    "origin": "Observed benchmark with simulated workflow errors"
+  },
+  {
+    "chapter": "45B",
+    "variant": "main",
+    "path": "notebooks/chapter_45b/Chapter_45B_Next_Generation_Computing.ipynb",
+    "origin": "CPU-only synthetic and theoretical teaching demonstrations"
+  },
+  {
     "chapter": "46",
     "variant": "main",
     "path": "notebooks/chapter_46/chapter_46_main.ipynb",
@@ -316,11 +340,5 @@
     "variant": "main",
     "path": "notebooks/chapter_48/chapter_48_main.ipynb",
     "origin": "new V9 educational reconstruction"
-  },
-  {
-    "chapter": "42A",
-    "variant": "observed",
-    "path": "notebooks/chapter_42a/chapter_42a_rand_health_insurance.ipynb",
-    "origin": "previously generated RAND notebook"
   }
 ]
